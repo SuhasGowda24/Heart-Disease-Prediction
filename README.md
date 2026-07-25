@@ -38,7 +38,7 @@ Accuracy : 94.44%
 
 ## Workflow
 
-- Data Collection
+- Data Loading
 - Data Cleaning
 - Exploratory Data Analysis(EDA)
 - Feature Engineering
